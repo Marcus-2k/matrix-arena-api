@@ -8,10 +8,9 @@
   "scripts": {
     "build": "nest build",
     "format": "prettier --write \"apps/**/*.ts\" \"libs/**/*.ts\"",
-    "start:dev:api": "nest start api --watch",
-    "start:prod:api": "node dist/apps/api/main",
-    "start:debug": "nest start --debug --watch",
-    "start:prod": "node dist/apps/matrix-arena-api/main",
+    "start:api:dev": "nest start api --watch",
+    "start:api:prod": "node dist/apps/api/main",
+    "start:api:debug": "nest start api --debug --watch",
     "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --fix",
     "test": "jest",
     "test:watch": "jest --watch",
@@ -20,7 +19,9 @@
     "test:e2e": "jest --config ./apps/matrix-arena-api/test/jest-e2e.json"
   },
   "dependencies": {
+    "@aws-sdk/client-ec2": "^3.1061.0",
     "@aws-sdk/client-s3": "^3.1053.0",
+    "@aws-sdk/s3-request-presigner": "^3.1057.0",
     "@nestjs/common": "^11.0.1",
     "@nestjs/config": "^4.0.4",
     "@nestjs/core": "^11.0.1",
@@ -32,6 +33,8 @@
     "@nestjs/typeorm": "^11.0.1",
     "@nestjs/websockets": "^11.1.23",
     "bcrypt": "^6.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
     "pg": "^8.21.0",

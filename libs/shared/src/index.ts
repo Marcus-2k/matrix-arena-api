@@ -1,2 +1,2 @@
-export * from './shared.module';
-export * from './shared.service';
+export * from './ssh/ssh.module';
+export * from './s3/s3.module';

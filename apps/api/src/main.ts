@@ -1,14 +1,15 @@
+import { ConfigService } from '@nestjs/config';
 import { NestFactory } from '@nestjs/core';
-import { ApiModule } from './api.module';
+import { AppModule } from './app.module';
 
 async function bootstrap() {
-  const app = await NestFactory.create(ApiModule);
+  const app = await NestFactory.create(AppModule);
 
-  // const configService = app.get(ConfigService);
+  const config = app.get(ConfigService);
 
-  // const port = configService.get<number>('PORT', 3000);
+  const port = config.get<number>('PORT', 3000);
 
-  await app.listen(3000);
+  await app.listen(port);
 }
 
 bootstrap();

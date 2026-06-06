@@ -22,18 +22,15 @@
     "strictBindCallApply": false,
     "noFallthroughCasesInSwitch": false,
     "paths": {
-      "@lib/database": [
-        "libs/database/src"
-      ],
-      "@lib/database/*": [
-        "libs/database/src/*"
-      ],
-      "@lib/shared": [
-        "libs/shared/src"
-      ],
-      "@lib/shared/*": [
-        "libs/shared/src/*"
-      ]
+      "@dto/*": ["apps/api/src/dto/*"],
+      "@dto": ["apps/api/src/dto"],
+      "@use-cases/*": ["apps/api/src/use-cases/*"],
+      "@use-cases": ["apps/api/src/use-cases"],
+
+      "@lib/database": ["libs/database/src"],
+      "@lib/database/*": ["libs/database/src/*"],
+      "@lib/shared": ["libs/shared/src"],
+      "@lib/shared/*": ["libs/shared/src/*"]
     }
   }
 }
